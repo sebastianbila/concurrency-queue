@@ -1,0 +1,17 @@
+.vscode
+node_modules
+dist
+*.DS_Store
+yarn.lock
+google_service_account.json
+yarn-error.log
+npm-debug.log
+.idea
+/media
+/storage
+temp/**
+benchmark/files
+jest/coverage/**
+.env
+**/.env
+**/.env.**
